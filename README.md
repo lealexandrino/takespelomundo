@@ -1,5 +1,7 @@
 # Takes pelo Mundo — edição de teste
 
+V2 — nova direção visual com imagens em destaque, fundos cromáticos derivados das fotografias, inclinação 3D e rota aérea ilustrativa animada (respeita preferência de movimento reduzido).
+
 Versão de teste para GitHub Pages do portal de viagens Takes pelo Mundo.
 
 ## Testar
@@ -19,4 +21,4 @@ As imagens iniciais são ilustrativas, geradas para demonstração, e podem ser 
 
 Para reconstruir a edição, instale as dependências com npm e execute `npm run build`.
 
-A raiz contém os arquivos estáticos de implantação (index.html, app.js, app.css e as imagens). O arquivo `codigo-fonte.zip` mantém a estrutura React editável, dependências declaradas e a saída compilada para testes ou futuras alterações.
+A raiz contém os arquivos estáticos de implantação (index.html, app.js, app.css e imagens). O arquivo `codigo-fonte.zip` contém a estrutura React editável e o build local. Para implantação plana, substituir referências `./images/` por `./` no bundle e ajustar os caminhos de index.html.
