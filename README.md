@@ -30,3 +30,5 @@ Na implantação plana da página, as referências `./images/` no bundle e `../i
 V2.4.2: logotipo circular com fotografia autoral fornecida pelo proprietário, mesma identidade visual do Instagram, favicon atualizado e apresentação de Leandro Alexandrino. A migração altera somente a descrição anterior padrão; descrições personalizadas no painel são preservadas.
 
 V2.4.3: adição de Vaticano, Colômbia (San Andrés) e Peru (Cusco), além de Londres e Edimburgo com pinos individuais na visão ampliada da Europa. Inglaterra e Escócia compõem o Reino Unido; o contador considera 23 países soberanos. Os mapas foram regenerados e as URLs versionadas para evitar imagens antigas em cache.
+
+V2.4.4: vídeo autoral de Nova York como fundo da abertura, otimizado em MP4/H.264, marca d’água incorporada, reprodução automática silenciosa em looping, poster de reserva e controle de pausa. Respeita a preferência de movimento reduzido. O mapa interativo dos países visitados permanece na seção Mapa.
