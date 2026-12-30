@@ -28,3 +28,5 @@ V2.4: mapa-múndi de países visitados, fundo cartográfico no hero, pinos inter
 Na implantação plana da página, as referências `./images/` no bundle e `../images/` no CSS são ajustadas à raiz, assim como os caminhos em index.html.
 
 V2.4.2: logotipo circular com fotografia autoral fornecida pelo proprietário, mesma identidade visual do Instagram, favicon atualizado e apresentação de Leandro Alexandrino. A migração altera somente a descrição anterior padrão; descrições personalizadas no painel são preservadas.
+
+V2.4.3: adição de Vaticano, Colômbia (San Andrés) e Peru (Cusco), além de Londres e Edimburgo com pinos individuais na visão ampliada da Europa. Inglaterra e Escócia compõem o Reino Unido; o contador considera 23 países soberanos. Os mapas foram regenerados e as URLs versionadas para evitar imagens antigas em cache.
