@@ -21,4 +21,6 @@ As imagens iniciais são ilustrativas, geradas para demonstração, e podem ser 
 
 Para reconstruir a edição, instale as dependências com npm e execute `npm run build`.
 
+V2.1: refinamentos responsivos, controles de toque ampliados e prevenção de rolagem horizontal. Prévia em diferentes larguras: `mobile-preview.html`.
+
 A raiz contém os arquivos estáticos de implantação (index.html, app.js, app.css e imagens). O arquivo `codigo-fonte.zip` contém a estrutura React editável e o build local. Para implantação plana, substituir referências `./images/` por `./` no bundle e ajustar os caminhos de index.html.
