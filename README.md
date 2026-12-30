@@ -21,7 +21,8 @@ As imagens iniciais são ilustrativas, geradas para demonstração, e podem ser 
 
 Para reconstruir a edição, instale as dependências com npm e execute `npm run build`.
 
-
 V2.3: portfólio autoral de cada viagem, com fotos ampliáveis e vídeos MP4 reproduzidos sob demanda; Londres inclui três fotos e dois vídeos enviados pelo proprietário. A imagem de capa ilustrativa permanece. O painel permite adicionar/remover registros e editar legendas (armazenamento local de teste).
 
-V2.2: menu compacto, layout responsivo e prévia em mobile-preview.html. Na implantação plana, substituir referências `./images/` por `./` no bundle e ajustar caminhos de index.html.
+V2.4: mapa-múndi de países visitados, fundo cartográfico no hero, pinos interativos, zoom Europa e lista de destinos por país. Lista inicial em `scripts/make-travel-map.mjs`. Os mapas são imagens transparentes de fronteiras ilustrativas da Natural Earth, distribuídas via world-atlas (dados em domínio público). A visão ampliada mantém pinos individuais na Europa. Para regenerar os mapas, instale as dependências e o Inkscape e execute `npm run map:generate`; em seguida, `npm run build`. A lista é estática, separada dos registros editáveis de viagem.
+
+Na implantação plana da página, as referências `./images/` no bundle e `../images/` no CSS são ajustadas à raiz, assim como os caminhos em index.html.
